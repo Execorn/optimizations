@@ -1,0 +1,291 @@
+{
+  "stage": 1,
+  "dataset": "matrix-2048-mod251-v1",
+  "instance": "35664-1797267230129481047",
+  "pid": 35664,
+  "config": {
+    "workers": 4,
+    "matrix_storage": "per_worker",
+    "scan_order": "columns"
+  },
+  "accepted": true,
+  "baseline_sha256": "2dc0d7026769e2aafcf69b4e882e14efca909fe444b7c089620dd2de0fa8eeca",
+  "reference": {
+    "side": 32,
+    "passes": 1,
+    "sum": 125660
+  },
+  "low": {
+    "clients": 1,
+    "waves": 5,
+    "attempts": 5,
+    "errors": 0,
+    "ok_rps": 8.206267352870366,
+    "p95_ok_ms": 121.461,
+    "elapsed_s": 0.60929041,
+    "cpu_ms": 0.0,
+    "utilization": 0.2467917384421002,
+    "server_before": {
+      "active": 0,
+      "busy_ns": 138041407,
+      "completed": 1,
+      "config": {
+        "workers": 4,
+        "matrix_storage": "per_worker",
+        "scan_order": "columns"
+      },
+      "dataset": "matrix-2048-mod251-v1",
+      "instance": "35664-1797267230129481047",
+      "peak_active": 1,
+      "pid": 35664,
+      "ready": true,
+      "refused": 0,
+      "uptime_ns": 3302102044,
+      "width": 2048
+    },
+    "server_after": {
+      "active": 0,
+      "busy_ns": 739512765,
+      "completed": 6,
+      "config": {
+        "workers": 4,
+        "matrix_storage": "per_worker",
+        "scan_order": "columns"
+      },
+      "dataset": "matrix-2048-mod251-v1",
+      "instance": "35664-1797267230129481047",
+      "peak_active": 1,
+      "pid": 35664,
+      "ready": true,
+      "refused": 0,
+      "uptime_ns": 3911392454,
+      "width": 2048
+    },
+    "samples": [
+      {
+        "wave": 1,
+        "status": 200,
+        "client_ms": 120.871,
+        "sum": 125660,
+        "scan_ns": 5378
+      },
+      {
+        "wave": 2,
+        "status": 200,
+        "client_ms": 121.104,
+        "sum": 125660,
+        "scan_ns": 7054
+      },
+      {
+        "wave": 3,
+        "status": 200,
+        "client_ms": 121.461,
+        "sum": 125660,
+        "scan_ns": 6705
+      },
+      {
+        "wave": 4,
+        "status": 200,
+        "client_ms": 121.119,
+        "sum": 125660,
+        "scan_ns": 6216
+      },
+      {
+        "wave": 5,
+        "status": 200,
+        "client_ms": 120.915,
+        "sum": 125660,
+        "scan_ns": 6635
+      }
+    ]
+  },
+  "burst": {
+    "clients": 4,
+    "waves": 5,
+    "attempts": 20,
+    "errors": 0,
+    "ok_rps": 32.485443707167626,
+    "p95_ok_ms": 121.944,
+    "elapsed_s": 0.615660361,
+    "cpu_ms": 10.0,
+    "utilization": 0.9776408388098256,
+    "server_before": {
+      "active": 0,
+      "busy_ns": 739512765,
+      "completed": 6,
+      "config": {
+        "workers": 4,
+        "matrix_storage": "per_worker",
+        "scan_order": "columns"
+      },
+      "dataset": "matrix-2048-mod251-v1",
+      "instance": "35664-1797267230129481047",
+      "peak_active": 1,
+      "pid": 35664,
+      "ready": true,
+      "refused": 0,
+      "uptime_ns": 3911924518,
+      "width": 2048
+    },
+    "server_after": {
+      "active": 0,
+      "busy_ns": 3147091612,
+      "completed": 26,
+      "config": {
+        "workers": 4,
+        "matrix_storage": "per_worker",
+        "scan_order": "columns"
+      },
+      "dataset": "matrix-2048-mod251-v1",
+      "instance": "35664-1797267230129481047",
+      "peak_active": 4,
+      "pid": 35664,
+      "ready": true,
+      "refused": 0,
+      "uptime_ns": 4527584879,
+      "width": 2048
+    },
+    "samples": [
+      {
+        "wave": 1,
+        "status": 200,
+        "client_ms": 121.816,
+        "sum": 125660,
+        "scan_ns": 8172
+      },
+      {
+        "wave": 1,
+        "status": 200,
+        "client_ms": 121.735,
+        "sum": 125660,
+        "scan_ns": 22559
+      },
+      {
+        "wave": 1,
+        "status": 200,
+        "client_ms": 121.011,
+        "sum": 125660,
+        "scan_ns": 7612
+      },
+      {
+        "wave": 1,
+        "status": 200,
+        "client_ms": 121.635,
+        "sum": 125660,
+        "scan_ns": 6566
+      },
+      {
+        "wave": 2,
+        "status": 200,
+        "client_ms": 121.629,
+        "sum": 125660,
+        "scan_ns": 6146
+      },
+      {
+        "wave": 2,
+        "status": 200,
+        "client_ms": 121.34,
+        "sum": 125660,
+        "scan_ns": 4261
+      },
+      {
+        "wave": 2,
+        "status": 200,
+        "client_ms": 120.971,
+        "sum": 125660,
+        "scan_ns": 5727
+      },
+      {
+        "wave": 2,
+        "status": 200,
+        "client_ms": 121.944,
+        "sum": 125660,
+        "scan_ns": 5238
+      },
+      {
+        "wave": 3,
+        "status": 200,
+        "client_ms": 120.839,
+        "sum": 125660,
+        "scan_ns": 5658
+      },
+      {
+        "wave": 3,
+        "status": 200,
+        "client_ms": 121.277,
+        "sum": 125660,
+        "scan_ns": 6076
+      },
+      {
+        "wave": 3,
+        "status": 200,
+        "client_ms": 121.635,
+        "sum": 125660,
+        "scan_ns": 6146
+      },
+      {
+        "wave": 3,
+        "status": 200,
+        "client_ms": 121.602,
+        "sum": 125660,
+        "scan_ns": 5238
+      },
+      {
+        "wave": 4,
+        "status": 200,
+        "client_ms": 122.051,
+        "sum": 125660,
+        "scan_ns": 8730
+      },
+      {
+        "wave": 4,
+        "status": 200,
+        "client_ms": 121.305,
+        "sum": 125660,
+        "scan_ns": 5099
+      },
+      {
+        "wave": 4,
+        "status": 200,
+        "client_ms": 121.156,
+        "sum": 125660,
+        "scan_ns": 5797
+      },
+      {
+        "wave": 4,
+        "status": 200,
+        "client_ms": 121.802,
+        "sum": 125660,
+        "scan_ns": 6635
+      },
+      {
+        "wave": 5,
+        "status": 200,
+        "client_ms": 120.963,
+        "sum": 125660,
+        "scan_ns": 6705
+      },
+      {
+        "wave": 5,
+        "status": 200,
+        "client_ms": 121.87,
+        "sum": 125660,
+        "scan_ns": 6216
+      },
+      {
+        "wave": 5,
+        "status": 200,
+        "client_ms": 121.352,
+        "sum": 125660,
+        "scan_ns": 7054
+      },
+      {
+        "wave": 5,
+        "status": 200,
+        "client_ms": 121.839,
+        "sum": 125660,
+        "scan_ns": 7055
+      }
+    ]
+  }
+}
