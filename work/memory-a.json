@@ -1,0 +1,103 @@
+{
+  "stage": 2,
+  "dataset": "matrix-2048-mod251-v1",
+  "instance": "37076-1797349283604917283",
+  "pid": 37076,
+  "config": {
+    "workers": 4,
+    "matrix_storage": "per_worker",
+    "scan_order": "columns"
+  },
+  "accepted": false,
+  "previous_sha256": "1db70b6fdc66cdb369e674e0ce8f552251b458252acdd3ede16e3f2b44ef12e2",
+  "cold": {
+    "VmSize": 1231612,
+    "VmRSS": 9560,
+    "RssAnon": 4436,
+    "Rss": 9560,
+    "Pss": 9548,
+    "Private_Dirty": 4436,
+    "minflt": 602,
+    "majflt": 0
+  },
+  "touched": {
+    "VmSize": 1298116,
+    "VmRSS": 76028,
+    "RssAnon": 70908,
+    "Rss": 76028,
+    "Pss": 76016,
+    "Private_Dirty": 70908,
+    "minflt": 963,
+    "majflt": 0
+  },
+  "warm": {
+    "VmSize": 1298116,
+    "VmRSS": 76028,
+    "RssAnon": 70908,
+    "Rss": 76028,
+    "Pss": 76016,
+    "Private_Dirty": 70908,
+    "minflt": 963,
+    "majflt": 0
+  },
+  "clients": 4,
+  "first_wave": [
+    {
+      "status": 200,
+      "client_ms": 138.589,
+      "sum": 125660,
+      "scan_ns": 7124
+    },
+    {
+      "status": 200,
+      "client_ms": 138.146,
+      "sum": 125660,
+      "scan_ns": 6635
+    },
+    {
+      "status": 200,
+      "client_ms": 137.931,
+      "sum": 125660,
+      "scan_ns": 5168
+    },
+    {
+      "status": 200,
+      "client_ms": 138.95,
+      "sum": 125660,
+      "scan_ns": 27658
+    }
+  ],
+  "second_wave": [
+    {
+      "status": 200,
+      "client_ms": 121.521,
+      "sum": 125660,
+      "scan_ns": 5658
+    },
+    {
+      "status": 200,
+      "client_ms": 122.056,
+      "sum": 125660,
+      "scan_ns": 5797
+    },
+    {
+      "status": 200,
+      "client_ms": 121.887,
+      "sum": 125660,
+      "scan_ns": 6146
+    },
+    {
+      "status": 200,
+      "client_ms": 121.339,
+      "sum": 125660,
+      "scan_ns": 5658
+    }
+  ],
+  "rss_gain_kib": 66468,
+  "budget_kib": 24576,
+  "reference": {
+    "side": 2048,
+    "passes": 1,
+    "sum": 524280621
+  }
+}
