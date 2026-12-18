@@ -1,0 +1,97 @@
+{
+  "stage": 3,
+  "dataset": "matrix-2048-mod251-v1",
+  "instance": "40174-1797611689054192847",
+  "pid": 40174,
+  "config": {
+    "workers": 4,
+    "matrix_storage": "shared",
+    "scan_order": "rows"
+  },
+  "accepted": true,
+  "previous_sha256": "8c92925a58b05f263a3d1c15c9a7f9ee31067f9ba562e42fc3db306b9b3e5e44",
+  "baseline_sha256": "a8bc423927308152b60ec5ea70c497e06485e3b94a1b6352c679d14af9de0884",
+  "series": {
+    "32": {
+      "samples": [
+        {
+          "status": 200,
+          "client_ms": 120.824,
+          "sum": 502640,
+          "scan_ns": 6634
+        },
+        {
+          "status": 200,
+          "client_ms": 120.845,
+          "sum": 502640,
+          "scan_ns": 8590
+        },
+        {
+          "status": 200,
+          "client_ms": 120.848,
+          "sum": 502640,
+          "scan_ns": 8032
+        },
+        {
+          "status": 200,
+          "client_ms": 120.821,
+          "sum": 502640,
+          "scan_ns": 7193
+        },
+        {
+          "status": 200,
+          "client_ms": 120.873,
+          "sum": 502640,
+          "scan_ns": 8590
+        }
+      ],
+      "median_ns": 8032,
+      "sum": 502640,
+      "reads": 4096
+    },
+    "2048": {
+      "samples": [
+        {
+          "status": 200,
+          "client_ms": 133.858,
+          "sum": 2097122484,
+          "scan_ns": 12980840
+        },
+        {
+          "status": 200,
+          "client_ms": 134.205,
+          "sum": 2097122484,
+          "scan_ns": 13025675
+        },
+        {
+          "status": 200,
+          "client_ms": 134.071,
+          "sum": 2097122484,
+          "scan_ns": 13266614
+        },
+        {
+          "status": 200,
+          "client_ms": 133.728,
+          "sum": 2097122484,
+          "scan_ns": 12852200
+        },
+        {
+          "status": 200,
+          "client_ms": 134.166,
+          "sum": 2097122484,
+          "scan_ns": 13229181
+        }
+      ],
+      "median_ns": 13025675,
+      "sum": 2097122484,
+      "reads": 16777216
+    }
+  },
+  "passes": 4,
+  "reference": {
+    "side": 2048,
+    "passes": 1,
+    "sum": 524280621
+  },
+  "speedup": 5.093311171973813
+}
